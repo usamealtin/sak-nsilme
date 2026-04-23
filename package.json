@@ -1,0 +1,12 @@
+{
+  "name": "learncss-root",
+  "version": "1.0.0",
+  "description": "Root package for LearnCSS MERN Application deployment",
+  "scripts": {
+    "start": "npm start --prefix backend",
+    "build-all": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
