@@ -14,7 +14,7 @@ const Dashboard = () => {
   useEffect(() => {
     const fetchProgress = async () => {
       try {
-        const { data } = await axios.get('http://localhost:5001/api/progress', {
+        const { data } = await axios.get('/api/progress', {
           headers: { Authorization: `Bearer ${user.token}` }
         });
         setProgress(data);
@@ -37,7 +37,7 @@ const Dashboard = () => {
     try {
       // 1. Mark as certified in backend
       if (!progress.isCertified) {
-        await axios.post('http://localhost:5001/api/progress/certify', {}, {
+        await axios.post('/api/progress/certify', {}, {
           headers: { Authorization: `Bearer ${user.token}` }
         });
         setProgress(prev => ({ ...prev, isCertified: true }));

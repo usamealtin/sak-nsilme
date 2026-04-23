@@ -67,7 +67,7 @@ const Quiz = () => {
       setSaving(true);
       try {
         await axios.post(
-          'http://localhost:5001/api/progress/quiz',
+          '/api/progress/quiz',
           {
             quizId: 'grid_basics_01',
             score: currentScore,
